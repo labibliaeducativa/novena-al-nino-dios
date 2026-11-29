@@ -1,12 +1,261 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Novena al Niño Dios: un camino de oración y celebración familiar hacia la Navidad.">
-    <title>Novena al Niño Dios</title>
+
+    <title>Novena al Niño Dios | Camino hacia Belén</title>
+
+    <style>
+        :root {
+            --marfil: #F6F0E4;
+            --dorado: #C5A15B;
+            --verde: #315443;
+            --rojo: #873F43;
+            --marron: #6B5141;
+            --texto: #51483F;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--marfil);
+            color: var(--texto);
+            font-family: Georgia, serif;
+        }
+
+        .portada {
+            min-height: 100vh;
+            padding: 35px 20px 50px;
+            text-align: center;
+            background:
+                radial-gradient(circle at 50% 18%,
+                #fffdf6 0%, var(--marfil) 65%);
+        }
+
+        .estrella {
+            color: var(--dorado);
+            font-size: 42px;
+            margin: 5px 0 15px;
+        }
+
+        .nacimiento {
+            max-width: 650px;
+            margin: 0 auto 25px;
+            padding: 35px 15px;
+            border-radius: 18px;
+            background: linear-gradient(
+                145deg, #315443, #243C32
+            );
+            color: #F6F0E4;
+            box-shadow: 0 8px 22px #00000018;
+        }
+
+        .nacimiento .estrella {
+            font-size: 38px;
+        }
+
+        .nacimiento .escena {
+            font-size: 65px;
+            margin: 12px 0;
+        }
+
+        .nacimiento p {
+            color: #E8D9B8;
+            margin: 8px 0 0;
+        }
+
+        h1 {
+            color: var(--marron);
+            font-size: clamp(32px, 7vw, 48px);
+            margin: 18px 0 8px;
+        }
+
+        .subtitulo {
+            color: var(--verde);
+            font-size: 21px;
+            margin: 10px 0;
+        }
+
+        .lema {
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 12px auto 30px;
+        }
+
+        .separador {
+            width: 85px;
+            height: 2px;
+            background: var(--dorado);
+            margin: 25px auto;
+        }
+
+        .accesos {
+            max-width: 650px;
+            margin: 0 auto;
+            display: grid;
+            gap: 16px;
+        }
+
+        .acceso {
+            display: block;
+            padding: 21px 15px;
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            box-shadow: 0 4px 12px #00000016;
+            transition: transform 0.2s ease;
+        }
+
+        .acceso:hover {
+            transform: translateY(-3px);
+        }
+
+        .acceso h2 {
+            font-size: 20px;
+            margin: 0 0 8px;
+        }
+
+        .acceso p {
+            font-size: 14px;
+            margin: 0;
+            opacity: 0.95;
+        }
+
+        .verde {
+            background: var(--verde);
+        }
+
+        .rojo {
+            background: var(--rojo);
+        }
+
+        .dorado {
+            background: var(--dorado);
+        }
+
+        .contenido {
+            display: none;
+            min-height: 70vh;
+            padding: 45px 22px;
+            text-align: center;
+        }
+
+        .contenido:target {
+            display: block;
+        }
+
+        .contenido h2 {
+            color: var(--verde);
+            font-size: 27px;
+        }
+
+        .contenido p {
+            line-height: 1.8;
+            max-width: 550px;
+            margin: 20px auto;
+        }
+
+        .volver {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 22px;
+            border-radius: 8px;
+            background: var(--verde);
+            color: white;
+            text-decoration: none;
+        }
+
+        footer {
+            padding: 25px 15px;
+            text-align: center;
+            color: var(--marron);
+            font-size: 13px;
+        }
+    </style>
 </head>
+
 <body>
+
+    <main>
+        <section class="portada" id="inicio">
+
+            <div class="estrella">✦</div>
+
+            <div class="nacimiento">
+                <div class="estrella">✧</div>
+                <div class="escena">✧ ★ ✧</div>
+                <h1>Novena al Niño Dios</h1>
+                <p>Camino hacia Belén</p>
+            </div>
+
+            <p class="subtitulo">
+                Un encuentro familiar con Jesús que nace
+            </p>
+
+            <div class="separador"></div>
+
+            <nav class="accesos" aria-label="Celebraciones">
+
+                <a class="acceso verde" href="#novena">
+                    <h2>1. Novena al Niño Dios</h2>
+                    <p>Del 15 al 23 de diciembre</p>
+                </a>
+
+                <a class="acceso rojo" href="#navidad">
+                    <h2>2. Celebración de Navidad</h2>
+                    <p>24 de diciembre</p>
+                </a>
+
+                <a class="acceso dorado" href="#fin-de-ano">
+                    <h2>3. Celebración de fin de año</h2>
+                    <p>31 de diciembre</p>
+                </a>
+
+            </nav>
+        </section>
+
+        <section class="contenido" id="novena">
+            <h2>Novena al Niño Dios</h2>
+            <p>
+                Nueve días de preparación espiritual
+                para recibir al Niño Jesús.
+            </p>
+            <a class="volver" href="#inicio">Volver al inicio</a>
+        </section>
+
+        <section class="contenido" id="navidad">
+            <h2>Celebración de Navidad</h2>
+            <p>
+                Cristo es nuestra luz.
+                Celebración familiar del 24 de diciembre.
+            </p>
+            <a class="volver" href="#inicio">Volver al inicio</a>
+        </section>
+
+        <section class="contenido" id="fin-de-ano">
+            <h2>Celebración de fin de año</h2>
+            <p>
+                Una celebración familiar para dar gracias
+                a Dios y encomendarle el nuevo año.
+            </p>
+            <a class="volver" href="#inicio">Volver al inicio</a>
+        </section>
+    </main>
+
+    <footer>
+        Novena al Niño Dios · Camino hacia Belén
+    </footer>
 
 </body>
 </html>
+
