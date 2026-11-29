@@ -48,17 +48,22 @@
             margin: 5px 0 15px;
         }
 
-        .nacimiento {
-            max-width: 650px;
-            margin: 0 auto 25px;
-            padding: 35px 15px;
-            border-radius: 18px;
-            background: linear-gradient(
-                145deg, #315443, #243C32
-            );
-            color: #F6F0E4;
-            box-shadow: 0 8px 22px #00000018;
-        }
+.nacimiento {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    padding: 0 0 25px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #315443, #243C32);
+    color: #F6F0E4;
+    box-shadow: 0 8px 22px #00000018;
+}
+
+.nacimiento img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 
         .nacimiento .estrella {
             font-size: 38px;
@@ -192,8 +197,7 @@
             <div class="estrella">✦</div>
 
             <div class="nacimiento">
-                <div class="estrella">✧</div>
-                <div class="escena">✧ ★ ✧</div>
+                <img src="nacimiento-novena.webp" alt="Nacimiento de Jesús en Belén">
                 <h1>Novena al Niño Dios</h1>
                 <p>Camino hacia Belén</p>
             </div>
