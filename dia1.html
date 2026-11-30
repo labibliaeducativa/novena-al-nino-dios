@@ -38,18 +38,16 @@
             border-top: 6px solid var(--verde);
         }
 
-        .estrella {
+        .emblema-belen {
             text-align: center;
-            color: var(--dorado);
-            font-size: 32px;
-            margin-bottom: 5px;
+            margin-bottom: 10px;
         }
 
         h1 {
             color: var(--verde);
             font-size: 24px;
             text-align: center;
-            margin: 0 0 8px;
+            margin: 0 0 10px;
         }
 
         .titulo-dia {
@@ -57,7 +55,15 @@
             font-size: 18px;
             font-weight: bold;
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
+        }
+
+        .ornamento-dia {
+            display: block;
+            color: var(--dorado);
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin-bottom: 4px;
         }
 
         .separador {
@@ -73,6 +79,20 @@
             border-bottom: 1px solid #e5dccb;
             padding-bottom: 6px;
             margin-top: 30px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .marca-cruz {
+            color: var(--dorado);
+            font-weight: normal;
+            font-size: 19px;
+        }
+
+        .marca-estrella {
+            color: var(--dorado);
+            font-size: 16px;
         }
 
         .palabra-dios {
@@ -90,6 +110,7 @@
             border-radius: 12px;
             text-align: center;
             margin: 15px 0;
+            border: 1px solid #ece3d2;
         }
 
         .coro {
@@ -120,7 +141,7 @@
             text-decoration: none;
             font-size: 15px;
             text-align: center;
-            flex: 1 1 200px;
+            flex: 1 1 160px;
         }
 
         .btn-verde {
@@ -143,29 +164,37 @@
 <body>
 
     <main class="contenedor">
-        <div class="estrella">✦</div>
+        <div class="emblema-belen">
+            <svg width="42" height="42" viewBox="0 0 40 40" fill="none" xmlns="http://w3.org">
+                <path d="M20 2L22.8 15.2L36 18L22.8 20.8L20 38L17.2 20.8L4 18L17.2 15.2L20 2Z" fill="#C5A15B"/>
+                <circle cx="20" cy="18" r="2.2" fill="#FFFDF8"/>
+            </svg>
+        </div>
         <h1>Novena de preparación al nacimiento del Niño Dios</h1>
-        <div class="titulo-dia">💫 1 - Día Primero: El amor de Dios, que nos dio a su Hijo</div>
+        <div class="titulo-dia">
+            <span class="ornamento-dia">— ✦ DÍA PRIMERO ✦ —</span>
+            El amor de Dios, que nos dio a su Hijo
+        </div>
         <div class="separador"></div>
 
-        <h2>☦️ Señal de la Cruz</h2>
+        <h2><span class="marca-cruz">✝</span> Señal de la Cruz</h2>
         <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro.</p>
         <p>En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
 
-        <h2>☦️ Acto de contrición</h2>
+        <h2><span class="marca-cruz">✝</span> Acto de contrición</h2>
         <p>Señor mío, Jesucristo, Dios y hombre verdadero, Creador, Padre y Redentor mío, por ser vos quien sois, y porque te amo sobre todas las cosas, me pesa de todo corazón haberos ofendido.</p>
         <p>Propongo firmemente nunca más pecar, apartarme de todas las ocasiones de ofenderos, confesarme y cumplir la penitencia que me fuera impuesta.</p>
         <p>Ofrezco, Señor, mi vida, obras y trabajos, en satisfacción de todos mis pecados, y así como os lo suplico, así confío en vuestra bondad y misericordia infinita, que me los perdonaréis, por los méritos de vuestra preciosísima sangre, pasión y muerte, y me daréis gracia para enmendarme, y perseverar en vuestro Santo amor y servicio hasta el fin de mi vida. Amén.</p>
 
-        <h2>🌟 Oración para todos los días</h2>
+        <h2><span class="marca-estrella">✦</span> Oración para todos los días</h2>
         <p>Oh Dios, Padre bueno, que por amor nos diste a Tu Hijo como Salvador y Redentor nuestro: por los méritos de su santa infancia, aumenta nuestra fe y haz que demos fruto abundante en buenas obras. Por Cristo, nuestro Señor. Amén.</p>
 
-        <h2>☦️ La Palabra de Dios — 1 Juan 4, 9</h2>
+        <h2><span class="marca-cruz">✝</span> La Palabra de Dios — 1 Juan 4, 9</h2>
         <div class="palabra-dios">
             «En esto se manifestó el amor de Dios en nosotros: en que Dios envió a su Hijo único al mundo para que vivamos por él».
         </div>
 
-        <h2>🌟 Reflexión</h2>
+        <h2><span class="marca-estrella">✦</span> Reflexión</h2>
         <p>San Juan dice en una sola frase lo que Dios ha hecho por nosotros: nos amó primero y nos dio a su Hijo. Jesús vino al mundo como un niño, en Belén, para que nadie tuviera miedo de acercarse a él.</p>
         <p>Dios ama a todos y a nadie rechaza. Su amor llega antes que nuestra respuesta y no depende de nuestros méritos. Muchas veces somos nosotros quienes nos alejamos de él por el pecado, y él sigue esperando con paciencia nuestro regreso.</p>
         <p>Al amor se responde con amor. Jesús enseñó a sus discípulos que quien lo ama guarda su palabra, y que el Padre y él vienen a vivir en quien la guarda.</p>
@@ -173,17 +202,17 @@
         <p><strong>Dile hoy al Niño Jesús:</strong> Señor, Tú me amaste primero; que yo te ame guardando Tu palabra.</p>
         <p class="nota">(Quedémonos un momento en silencio.)</p>
 
-        <h2>💫 Propósito</h2>
+                <h2><span class="marca-estrella">✦</span> Propósito</h2>
         <p>Haré hoy algún bien concreto a quien tenga cerca, por amor a Dios.</p>
 
-        <h2>☦️ Oración comunitaria</h2>
+        <h2><span class="marca-cruz">✝</span> Oración comunitaria</h2>
         <p>• Para que todos los cristianos vivamos unidos y nos queramos como hermanos. <strong>Escúchanos, Señor.</strong></p>
         <p>• Para que, si así lo quiere, el Niño Jesús nos conceda lo que esperamos de esta novena. <strong>Escúchanos, Señor.</strong></p>
         <p class="nota">(Puedes añadir tus peticiones.)</p>
 
-        <h2>🌟 Gozos</h2>
+        <h2><span class="marca-estrella">✦</span> Gozos</h2>
         <div class="gozos">
-            <p class="coro">Dulce Jesús mío, mi niño adorado,<br>ven a nuestras almas, ven no tardes tanto.</p>
+            <p class="coro">✦ Dulce Jesús mío, mi niño adorado,<br>ven a nuestras almas, ven no tardes tanto. ✦</p>
             <p>Oh sapiencia suma del Dios soberano,<br>que al nivel de un niño te has rebajado.<br>Oh divino niño, ven para enseñarnos<br>la prudencia que hace verdaderos sabios.</p>
             <p class="coro">Ven a nuestras almas, ven no tardes tanto.</p>
             <p>Oh raíz sagrada de José que en lo alto<br>presentas al orbe tu fragante nardo.<br>Dulcísimo niño que has sido llamado<br>lirio de los valles, bella flor del campo.</p>
@@ -194,24 +223,24 @@
             <p class="coro">Ven a nuestras almas, ven no tardes tanto.</p>
         </div>
 
-        <h2>🌟 A la Santísima Virgen</h2>
+        <h2><span class="marca-estrella">✦</span> A la Santísima Virgen</h2>
         <p>Soberana María que por vuestras grandes virtudes, y especialmente por vuestra humildad, Dios quiso escogerte para ser su madre; os suplico que vos misma preparéis y dispongáis mi alma y la de todos, para el nacimiento espiritual de vuestro adorado Hijo.</p>
         <p>¡Oh dulcísima Madre! Comunicadme algo del profundo recogimiento y tierno amor con que le recibisteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad.</p>
         <p class="nota">- Rezar: Avemaría.</p>
 
-        <h2>🌟 A San José</h2>
+        <h2><span class="marca-estrella">✦</span> A San José</h2>
         <p>¡Oh Santísimo José!, esposo de la Virgen María y padre putativo de Jesús. Gracias a Dios que te escogió y a ti por responder con tanta virtud. Dios te dotó con todos los dones proporcionados a tan excelente grandeza; os ruego por el amor que tuviste al Divino Niño, me ayudes a tener el mismo fervor para recibirle en la Eucaristía. Amén.</p>
         <p class="nota">- Rezar: Padre Nuestro, Avemaría, Gloria.</p>
 
-        <h2>🌟 Oración al Niño Jesús</h2>
+        <h2><span class="marca-estrella">✦</span> Oración al Niño Jesús</h2>
         <p>Acordaos, ¡oh dulcísimo Niño Jesús!, que dijiste a la Venerable Margarita del Santísimo Sacramento: “Todo lo que quieras pedir, pídelo por los méritos de mi infancia y nada te será negado”.</p>
         <p>Llenos de confianza en Vos, ¡Oh Jesús, que sois la misma verdad!, venimos reconociendo que somos pecadores. Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada. Nos entregamos a Vos, ¡oh Niño omnipotente! Seguros de que no quedará frustrada nuestra esperanza y de que en virtud de vuestra divina promesa, acogeréis nuestra súplica. Amén.</p>
 
-        <h2>☦️ Oración final</h2>
+        <h2><span class="marca-cruz">✝</span> Oración final</h2>
         <p>Oh Jesús, que no viniste a ser servido sino a servir, haz que, siguiendo Tu ejemplo, sirvamos con generosidad a nuestros hermanos. Tú que vives y reinas por los siglos de los siglos. Amén.</p>
 
-        <h2>— Padre nuestro, Avemaría y Gloria —</h2>
-                <p><strong>Padre nuestro</strong>, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación y líbranos del mal. Amén.</p>
+        <h2><span class="marca-estrella">✦</span> Padre nuestro, Avemaría y Gloria</h2>
+        <p><strong>Padre nuestro</strong>, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación y líbranos del mal. Amén.</p>
         <p><strong>Dios te salve, María</strong>, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.</p>
         <p><strong>Gloria</strong> al Padre y al Hijo y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>
 
@@ -227,4 +256,3 @@
 
 </body>
 </html>
-
