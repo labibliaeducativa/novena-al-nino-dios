@@ -1,56 +1,228 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Día 4 · Novena al Niño Dios</title>
+
 <style>
-:root{--marfil:#F6F0E4;--dorado:#C5A15B;--verde:#315443;--rojo:#873F43;--marron:#6B5141;--texto:#51483F}
-*{box-sizing:border-box}
-body{margin:0;background:var(--marfil);color:var(--texto);font-family:Georgia,serif;line-height:1.75;padding:25px 18px 50px}
-.contenedor{max-width:650px;margin:0 auto;background:#fffdf8;padding:28px 24px;border-radius:14px;box-shadow:0 3px 14px #372a191a}
-.encabezado{text-align:center;margin-bottom:28px}
-.encabezado h1{color:var(--verde);font-size:1.55rem;margin:0 0 8px}
-.encabezado p{color:var(--marron);font-style:italic;margin:0}
-h2{color:var(--verde);font-size:1.18rem;margin:28px 0 10px;border-bottom:1px solid #e5d8bd;padding-bottom:6px}
-.marca-estrella{color:var(--dorado)}
-.marca-cruz{color:var(--rojo)}
-p{margin:10px 0}
-.lectura,.reflexion,.oracion{background:#f8f3e9;border-left:4px solid var(--dorado);border-radius:7px;padding:13px 15px}
-.cita{color:var(--marron);font-weight:bold}
-.nota{color:var(--marron);font-style:italic}
-.silencio{text-align:center;color:var(--marron);font-style:italic;margin:20px 0}
-.proposito{background:#edf2eb;border-left:4px solid var(--verde);padding:13px 15px;border-radius:7px}
-.coro{text-align:center;color:var(--rojo);font-weight:bold;margin:15px 0}
-.gozos p{margin:12px 0}
-.navegacion{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:32px}
-.btn{display:inline-block;text-decoration:none;color:white;padding:10px 16px;border-radius:7px;font-size:.95rem}
-.btn-rojo{background:var(--rojo)}
-.btn-dorado{background:var(--dorado);color:#302719}
-.btn-verde{background:var(--verde)}
-footer{text-align:center;color:#887b69;font-size:.82rem;margin:28px auto 0}
-@media(max-width:480px){body{padding:16px 10px 35px}.contenedor{padding:22px 17px}}
+:root{
+  --marfil:#F6F0E4;
+  --dorado:#C5A15B;
+  --verde:#315443;
+  --rojo:#873F43;
+  --marron:#6B5141;
+  --texto:#51483F;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:var(--marfil);
+  color:var(--texto);
+  font-family:Georgia,serif;
+  line-height:1.75;
+  padding:25px 18px 50px;
+}
+
+.contenedor{
+  max-width:650px;
+  margin:0 auto;
+  background:#fffdf8;
+  padding:28px 24px;
+  border-radius:18px;
+  border-top:5px solid var(--verde);
+  box-shadow:0 3px 14px #372a191a;
+}
+
+.encabezado{
+  text-align:center;
+  margin-bottom:28px;
+}
+
+.emblema{
+  display:block;
+  width:48px;
+  height:48px;
+  margin:0 auto 12px;
+}
+
+.encabezado h1{
+  color:var(--verde);
+  font-size:1.55rem;
+  margin:0 0 8px;
+}
+
+.encabezado p{
+  color:var(--marron);
+  font-style:italic;
+  margin:0;
+}
+
+h2{
+  color:var(--verde);
+  font-size:1.18rem;
+  margin:28px 0 10px;
+  border-bottom:1px solid #e5d8bd;
+  padding-bottom:6px;
+}
+
+.marca-estrella{
+  color:var(--dorado);
+}
+
+.marca-cruz{
+  color:var(--rojo);
+}
+
+p{
+  margin:10px 0;
+}
+
+.lectura,
+.reflexion,
+.oracion{
+  background:#f8f3e9;
+  border-left:4px solid var(--dorado);
+  border-radius:7px;
+  padding:13px 15px;
+}
+
+.cita{
+  color:var(--marron);
+  font-weight:bold;
+}
+
+.nota{
+  color:var(--marron);
+  font-style:italic;
+}
+
+.silencio{
+  text-align:center;
+  color:var(--marron);
+  font-style:italic;
+  margin:20px 0;
+}
+
+.proposito{
+  background:#edf2eb;
+  border-left:4px solid var(--verde);
+  padding:13px 15px;
+  border-radius:7px;
+}
+
+.coro{
+  text-align:center;
+  color:var(--rojo);
+  font-weight:bold;
+  margin:15px 0;
+}
+
+.gozos p{
+  margin:12px 0;
+}
+
+.navegacion{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  margin-top:32px;
+}
+
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  color:white;
+  padding:11px 18px;
+  border-radius:7px;
+  font-size:.95rem;
+  text-align:center;
+  transition:opacity .2s ease;
+}
+
+.btn:hover{
+  opacity:.88;
+}
+
+.btn-rojo{
+  background:var(--rojo);
+}
+
+.btn-dorado{
+  background:var(--dorado);
+  color:#302719;
+}
+
+.btn-verde{
+  background:var(--verde);
+}
+
+footer{
+  text-align:center;
+  color:#887b69;
+  font-size:.82rem;
+  margin:28px auto 0;
+}
+
+@media(max-width:480px){
+  body{
+    padding:16px 10px 35px;
+  }
+
+  .contenedor{
+    padding:22px 17px;
+  }
+
+  .navegacion{
+    flex-direction:column;
+  }
+
+  .btn{
+    width:100%;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <main class="contenedor">
 
 <header class="encabezado">
+
+<svg class="emblema" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Estrella de Belén">
+<path d="M50 3 L59 38 L94 50 L59 59 L50 97 L41 59 L6 50 L41 38 Z" fill="#C5A15B"/>
+<circle cx="50" cy="50" r="9" fill="#fffdf8"/>
+</svg>
+
 <h1>Novena al Niño Dios</h1>
 <p>Camino hacia Belén · Día 4 · 18 de diciembre</p>
+
 </header>
 
 <h2><span class="marca-cruz">☦</span> Señal de la Cruz</h2>
+
 <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro.</p>
 <p>En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
 
 <h2><span class="marca-cruz">☦</span> Acto de contrición</h2>
+
 <p>Señor mío, Jesucristo, Dios y hombre verdadero, Creador, Padre y Redentor mío, Por ser voz quién sois, y porque te amo sobre todas las cosas, me pesa de todo corazón haberos ofendido.</p>
+
 <p>Propongo firmemente nunca más pecar, apartarme de todas las ocasiones de ofenderos, confesarme y, cumplir la penitencia que me fuera impuesta.</p>
+
 <p>Ofrezco, señor, mi vida, obras y trabajos, en satisfacción de todos mis pecados, y así como os lo suplico, así confío en vuestra bondad y misericordia infinita, que me los perdonaréis, por los méritos de vuestra preciosísima sangre, pasión y muerte, y me dareis gracia para enmendarme, y perseverar en vuestro Santo amor y servicio hasta el fin de mi vida.</p>
+
 <p>Amén.</p>
 
 <h2><span class="marca-estrella">✦</span> Oración para todos los días</h2>
+
 <div class="oracion">
 <p>Oh Dios, Padre bueno, que por amor nos diste a Tu Hijo como Salvador y Redentor nuestro: por los méritos de su santa infancia, aumenta nuestra fe y haz que demos fruto abundante en buenas obras. Por Cristo, nuestro Señor. Amén.</p>
 </div>
@@ -58,102 +230,197 @@ footer{text-align:center;color:#887b69;font-size:.82rem;margin:28px auto 0}
 <h2><span class="marca-estrella">✦</span> Día Cuarto: El anuncio de Simeón</h2>
 
 <h2><span class="marca-cruz">☦</span> La Palabra de Dios</h2>
+
 <p class="cita">Lucas 2, 34-35</p>
+
 <div class="lectura">
 <p>Simeón los bendijo y dijo a María, la madre del niño:</p>
+
 <p>«Mira: este niño está puesto para que muchos caigan y se levanten en Israel, y para ser una señal que encontrará oposición —y una espada atravesará tu propia alma—, para que salgan a la luz los pensamientos de muchos corazones».</p>
 </div>
 
 <h2><span class="marca-estrella">✦</span> Reflexión</h2>
+
 <div class="reflexion">
 <p>Simeón tomó al Niño en brazos y bendijo a Dios.</p>
+
 <p>Después anunció a María algo difícil: su Hijo sería una señal que muchos rechazarían, y a ella una espada le atravesaría el alma.</p>
+
 <p>Jesús vino para todos, y a nadie obliga. Dios nos creó libres y respeta esa libertad: su amor se ofrece y espera nuestra respuesta. Ante el Niño de Belén cada uno decide si lo recibe o lo deja pasar de largo.</p>
+
 <p>María guardó aquel anuncio en su corazón.</p>
+
 <p>Con fe, y también con dolor, acompañó a su Hijo hasta la cruz, y allí permaneció de pie junto a él.</p>
+
 <p>También tú eliges cada día. Puedes abrirle la puerta a Jesús en las decisiones pequeñas: en lo que haces, en lo que dices y en lo que dejas de hacer.</p>
+
 <p>Dile hoy al Niño Jesús: Señor, quiero recibirte; pon orden en mi vida para que nada me aparte de Ti.</p>
 </div>
 
 <p class="silencio">(Quedémonos un momento en silencio.)</p>
 
 <h2><span class="marca-estrella">✦</span> Propósito</h2>
+
 <div class="proposito">
 <p>Pondré orden hoy en algo de mi vida que me aleja de Dios.</p>
 </div>
 
 <h2><span class="marca-cruz">☦</span> Oración Comunitaria</h2>
+
 <p>Como hijos que hablan con un padre que los ama, contemos a Dios lo que necesitamos:</p>
+
 <p>Para que no hagamos mal uso de la libertad que Dios nos dio.</p>
 <p class="coro">Escúchanos, Señor.</p>
+
 <p>Para que el Señor, si conviene para nuestra salvación, nos conceda lo que le pedimos.</p>
 <p class="coro">Escúchanos, Señor.</p>
 
 <h2><span class="marca-estrella">✦</span> Gozos</h2>
+
 <div class="gozos">
-<p class="coro">Dulce Jesús mío,<br>mi niño adorado,<br>ven a nuestras almas,<br>ven no tardes tanto.</p>
 
-<p>Oh sapiencia suma<br>del Dios soberano,<br>que al nivel de un niño<br>te has rebajado.</p>
+<p class="coro">
+Dulce Jesús mío,<br>
+mi niño adorado,<br>
+ven a nuestras almas,<br>
+ven no tardes tanto.
+</p>
 
-<p>Oh divino niño,<br>ven para enseñarnos<br>la prudencia que hace<br>verdaderos sabios.</p>
+<p>
+Oh sapiencia suma<br>
+del Dios soberano,<br>
+que al nivel de un niño<br>
+te has rebajado.
+</p>
 
-<p class="coro">Ven a nuestras almas,<br>ven no tardes tanto.</p>
+<p>
+Oh divino niño,<br>
+ven para enseñarnos<br>
+la prudencia que hace<br>
+verdaderos sabios.
+</p>
 
-<p>Oh raíz sagrada<br>de José que en lo alto<br>presentas al orbe<br>tu fragante nardo.</p>
+<p class="coro">
+Ven a nuestras almas,<br>
+ven no tardes tanto.
+</p>
 
-<p>Dulcísimo niño<br>que has sido llamado<br>lirio de los valles,<br>bella flor del campo.</p>
+<p>
+Oh raíz sagrada<br>
+de José que en lo alto<br>
+presentas al orbe<br>
+tu fragante nardo.
+</p>
 
-<p class="coro">Ven a nuestras almas,<br>ven no tardes tanto.</p>
+<p>
+Dulcísimo niño<br>
+que has sido llamado<br>
+lirio de los valles,<br>
+bella flor del campo.
+</p>
 
-<p>Oh luz de oriente,<br>sol de eternos rayos,<br>que entre las tinieblas<br>tu resplandor veamos.</p>
+<p class="coro">
+Ven a nuestras almas,<br>
+ven no tardes tanto.
+</p>
 
-<p>Niño tan precioso,<br>dicha del cristiano,<br>brille la sonrisa<br>de tus dulces labios.</p>
+<p>
+Oh luz de oriente,<br>
+sol de eternos rayos,<br>
+que entre las tinieblas<br>
+tu resplandor veamos.
+</p>
 
-<p class="coro">Ven a nuestras almas,<br>ven no tardes tanto.</p>
+<p>
+Niño tan precioso,<br>
+dicha del cristiano,<br>
+brille la sonrisa<br>
+de tus dulces labios.
+</p>
 
-<p>Rey de las naciones,<br>Emanuel preclaro,<br>de Israel anhelo,<br>pastor de rebaño.</p>
+<p class="coro">
+Ven a nuestras almas,<br>
+ven no tardes tanto.
+</p>
 
-<p>Niño que apacientas<br>con suave cayado,<br>ya la oveja arisca,<br>ya el cordero manso.</p>
+<p>
+Rey de las naciones,<br>
+Emanuel preclaro,<br>
+de Israel anhelo,<br>
+pastor de rebaño.
+</p>
 
-<p class="coro">Ven a nuestras almas,<br>ven no tardes tanto.</p>
+<p>
+Niño que apacientas<br>
+con suave cayado,<br>
+ya la oveja arisca,<br>
+ya el cordero manso.
+</p>
+
+<p class="coro">
+Ven a nuestras almas,<br>
+ven no tardes tanto.
+</p>
+
 </div>
 
 <h2><span class="marca-estrella">✦</span> A la Santísima Virgen</h2>
+
 <p>Soberana María que por vuestras grandes virtudes, y especialmente por vuestra humildad, Dios quiso escogerte para ser su madre; os suplico que vos misma prepareis y dispongais mi alma y la de todos, para el nacimiento espiritual de vuestro adorado Hijo.</p>
+
 <p>¡Oh dulcísima Madre! Comunicadme algo del profundo recogimiento y tierno amor con que le recibisteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad.</p>
+
 <p class="nota">- Rezar: Avemaría.</p>
 
 <h2><span class="marca-estrella">✦</span> A San José</h2>
+
 <p>¡Oh Santísimo José!, esposo de la Virgen María y padre putativo de Jesús.</p>
+
 <p>Gracias a Dios que te escogió y a ti por responder con tanta virtud. Dios te dotó con todos los dones proporcionados a tan excelente grandeza; os ruego por el amor que tuviste al Divino Niño, me ayudes a tener el mismo fervor para recibirle en la Eucaristía.</p>
+
 <p>Amén. <span class="nota">-Rezar: Padre Nuestro, Avemaría, Gloria.</span></p>
 
 <h2><span class="marca-estrella">✦</span> Oración al Niño Jesús</h2>
+
 <p>Acordaos, ¡oh dulcísimo Niño Jesús!, que dijiste a la Venerable Margarita del Santísimo Sacramento:</p>
+
 <p>“Todo lo que quieras pedir, pídelo por los meritos de mi infancia y nada te será negado”.</p>
+
 <p>Llenos de confianza en Vos, ¡Oh Jesús, que sois la misma verdad, venimos reconociendo que somos pecadores. Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada.</p>
+
 <p>Nos entregamos a Vos, ¡oh Niño omnipotente! Seguros de que no quedará frustrada nuestra esperanza y de que en virtud de vuestra divina promesa, acogeréis nuestra súplica. Amen.</p>
 
 <h2><span class="marca-cruz">☦</span> Oración final</h2>
+
 <p>Oh Jesús, que no viniste a ser servido sino a servir, haz que, siguiendo Tu ejemplo, sirvamos con generosidad a nuestros hermanos. Tú que vives y reinas por los siglos de los siglos. Amén.</p>
 
 <h2><span class="marca-estrella">✦</span> Padre nuestro, Avemaría y Gloria</h2>
+
 <p><strong>Padre nuestro</strong>, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo.</p>
+
 <p>Danos hoy nuestro pan de cada día; perdona nuestras ofensas como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación y líbranos del mal. Amén.</p>
+
 <p><strong>Dios te salve, María</strong>, llena eres de gracia; el Señor es contigo.</p>
+
 <p>Bendita tú eres entre todas las mujeres y bendito es el fruto de tu vientre, Jesús.</p>
+
 <p>Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.</p>
+
 <p><strong>Gloria al Padre y al Hijo y al Espíritu Santo.</strong></p>
+
 <p>Como era en el principio, ahora y siempre, por los siglos de los siglos.</p>
+
 <p>Amén.</p>
 
-<nav class="navegacion">
+<nav class="navegacion" aria-label="Navegación entre días de la novena">
 <a class="btn btn-rojo" href="dia3.html">Día anterior</a>
 <a class="btn btn-dorado" href="dia5.html">Día siguiente</a>
 <a class="btn btn-verde" href="index.html">Volver al inicio</a>
 </nav>
 
 </main>
+
 <footer>Novena al Niño Dios · Camino hacia Belén</footer>
+
 </body>
-  </html>
+</html>
