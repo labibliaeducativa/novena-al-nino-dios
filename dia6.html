@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Día 6 · Jesús recibe a los niños | Novena al Niño Dios</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root {
+      --marfil: #F6F0E4;
+      --marfil-claro: #FCF9F2;
+      --dorado: #C5A15B;
+      --dorado-suave: rgba(197, 161, 91, 0.35);
+      --verde: #315443;
+      --rojo: #873F43;
+      --marron: #6B5141;
+      --texto: #51483F;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--marfil);
+      color: var(--texto);
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.08rem;
+      line-height: 1.75;
+      padding: 1.25rem 1rem 3rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .contenedor {
+      max-width: 720px;
+      margin: 0 auto;
+      background-color: var(--marfil-claro);
+      border: 1px solid var(--dorado-suave);
+      border-radius: 14px;
+      padding: 2rem 1.4rem 2.5rem;
+      box-shadow: 0 8px 28px rgba(81, 72, 63, 0.06);
+    }
+
+    @media (min-width: 600px) {
+      .contenedor {
+        padding: 2.75rem 2.75rem 3rem;
+      }
+    }
+
+    /* Encabezado y Estrella */
+    .encabezado {
+      text-align: center;
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--dorado-suave);
+    }
+
+    .estrella-belen {
+      width: 44px;
+      height: 44px;
+      margin: 0 auto 0.75rem;
+      display: block;
+    }
+
+    .subtitulo-dia {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--dorado);
+      margin-bottom: 0.35rem;
+    }
+
+    .fecha-dia {
+      font-size: 0.9rem;
+      color: var(--marron);
+      font-style: italic;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.05rem;
+      font-weight: 700;
+      color: var(--verde);
+      line-height: 1.2;
+      margin-top: 0.25rem;
+    }
+
+    /* Secciones y títulos */
+    section {
+      margin-bottom: 2.1rem;
+    }
+
+    h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--verde);
+      text-align: center;
+      margin-bottom: 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    .marca-cruz {
+      color: var(--rojo);
+      font-weight: 400;
+      margin-right: 0.3rem;
+    }
+
+    .marca-estrella {
+      color: var(--dorado);
+      font-weight: 400;
+      margin-right: 0.3rem;
+    }
+
+    p {
+      margin-bottom: 0.95rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .indicacion-rezo {
+      font-style: italic;
+      color: var(--rojo);
+      font-weight: 500;
+      margin-top: 0.5rem;
+    }
+
+    .silencio {
+      text-align: center;
+      font-style: italic;
+      color: var(--marron);
+      margin-top: 1rem;
+      font-size: 0.98rem;
+    }
+
+    /* Caja destacada Palabra de Dios */
+    .caja-palabra {
+      background-color: var(--marfil);
+      border-left: 3.5px solid var(--dorado);
+      border-radius: 0 10px 10px 0;
+      padding: 1.35rem 1.35rem;
+      margin: 1.5rem 0 2rem;
+    }
+
+    .cita-biblica {
+      text-align: center;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--rojo);
+      margin-bottom: 0.85rem;
+    }
+
+    /* Caja Propósito */
+    .caja-proposito {
+      background-color: rgba(49, 84, 67, 0.06);
+      border: 1px solid rgba(49, 84, 67, 0.22);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+      text-align: center;
+    }
+
+    /* Oración comunitaria */
+    .respuesta-comunitaria {
+      color: var(--rojo);
+      font-weight: 600;
+      font-style: italic;
+      display: block;
+      margin-top: 0.2rem;
+    }
+
+    /* Bloque de Gozos */
+    .bloque-gozos {
+      background-color: var(--marfil);
+      border: 1px solid var(--dorado-suave);
+      border-radius: 12px;
+      padding: 1.6rem 1.2rem;
+      margin: 2rem 0;
+      text-align: center;
+    }
+
+    .coro-inicial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--rojo);
+      line-height: 1.45;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px dashed var(--dorado-suave);
+    }
+
+    .estrofa-gozo {
+      max-width: 540px;
+      margin: 0 auto 1.35rem;
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+
+    .estrofa-gozo .verso {
+      display: block;
+    }
+
+    .coro-respuesta {
+      font-weight: 600;
+      font-style: italic;
+      color: var(--verde);
+      margin-top: 0.55rem;
+      display: block;
+    }
+
+    /* Separador ornamental */
+    .separador {
+      text-align: center;
+      color: var(--dorado);
+      letter-spacing: 0.5rem;
+      margin: 1.75rem 0;
+      font-size: 0.9rem;
+    }
+
+    /* Navegación final */
+    .navegacion-dias {
+      margin-top: 2.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--dorado-suave);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .fila-anterior-siguiente {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+
+    .btn-nav {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .btn-secundario {
+      background-color: var(--marfil);
+      color: var(--verde);
+      border: 1px solid var(--dorado);
+    }
+
+    .btn-secundario:hover {
+      background-color: var(--verde);
+      color: var(--marfil-claro);
+      border-color: var(--verde);
+    }
+
+    .btn-inicio {
+      background-color: var(--verde);
+      color: var(--marfil-claro);
+      border: 1px solid var(--verde);
+      width: 100%;
+    }
+
+    .btn-inicio:hover {
+      background-color: #244032;
+    }
+  </style>
+</head>
+<body>
+  <main class="contenedor">
+    <header class="encabezado">
+      <svg class="estrella-belen" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org" aria-hidden="true">
+        <path d="M32 2L36.8 25.2L60 30L36.8 34.8L32 62L27.2 34.8L4 30L27.2 25.2L32 2Z" fill="#C5A15B"/>
+        <path d="M32 13L34.5 27.5L49 30L34.5 32.5L32 47L29.5 32.5L15 30L29.5 27.5L32 13Z" fill="#FCF9F2" fill-opacity="0.45"/>
+        <circle cx="32" cy="30" r="3" fill="#873F43"/>
+      </svg>
+      <div class="subtitulo-dia">— ✦ DÍA SEXTO ✦ —</div>
+      <div class="fecha-dia">20 de diciembre</div>
+      <h1>Jesús recibe a los niños</h1>
+    </header>
+
+    <section>
+      <h2><span class="marca-cruz">✝</span> Señal de la Cruz</h2>
+      <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro.</p>
+      <p>En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    </section>
+
+    <section>
+      <h2><span class="marca-cruz">✝</span> Acto de contrición</h2>
+      <p>Señor mío, Jesucristo, Dios y hombre verdadero, Creador, Padre y Redentor mío, por ser vos quien sois, y porque te amo sobre todas las cosas, me pesa de todo corazón haberos ofendido.</p>
+      <p>Propongo firmemente nunca más pecar, apartarme de todas las ocasiones de ofenderos, confesarme y cumplir la penitencia que me fuera impuesta.</p>
+      <p>Ofrezco, Señor, mi vida, obras y trabajos, en satisfacción de todos mis pecados, y así como os lo suplico, así confío en vuestra bondad y misericordia infinita, que me los perdonaréis, por los méritos de vuestra preciosísima sangre, pasión y muerte, y me daréis gracia para enmendarme, y perseverar en vuestro santo amor y servicio hasta el fin de mi vida. Amén.</p>
+    </section>
+
+    <section>
+      <h2><span class="marca-estrella">✦</span> Oración para todos los días</h2>
+      <p>Oh Dios, Padre bueno, que por amor nos diste a Tu Hijo como Salvador y Redentor nuestro: por los méritos de su santa infancia, aumenta nuestra fe y haz que demos fruto abundante en buenas obras. Por Cristo, nuestro Señor. Amén.</p>
+    </section>
+
+    <section class="caja-palabra">
+      <h2><span class="marca-cruz">✝</span> La Palabra de Dios</h2>
+      <div class="cita-biblica">Marcos 10, 13-16</div>
+      <p>Le acercaban a Jesús unos niños para que él los tocara, y los discípulos reñían a los que los llevaban.</p>
+      <p>Jesús, al verlo, se indignó y les dijo: «Dejen venir a mí a los niños, no se lo impidan, porque a los que son como ellos les pertenece el reino de Dios.</p>
+      <p>En verdad les digo: el que no recibe como un niño el reino de Dios, no entrará en él».</p>
+      <p>Y los tomaba en brazos y los bendecía, poniendo sus manos sobre ellos.</p>
+    </section>
+
+    <section>
+      <h2><span class="marca-estrella">✦</span> Reflexión</h2>
+      <p>Unos llevaban sus niños a Jesús, y los discípulos los reñían. Jesús se indignó con ellos y les dijo que dejaran a los pequeños acercarse a él.</p>
+      <p>Los tomó en brazos, les impuso las manos y los bendijo.</p>
+      <p>Un niño recibe lo que se le da sin hacer cuentas. Así quiere Jesús que recibamos el reino de Dios: como un regalo, con la confianza de quien se sabe querido por su Padre.</p>
+      <p>La imagen del Divino Niño lo muestra de pie, con los brazos abiertos. Invita a acercarse a él sin miedo, a cualquier edad y en cualquier situación de la vida.</p>
+      ```html
+    <section>
+      <h2><span class="marca-cruz">✝</span> Oración Comunitaria</h2>
+      <p>Con la luz de la Palabra de Dios, hagamos nuestra oración:</p>
+      <p>Para que Jesús nos dé un corazón dócil a lo que nos enseña.
+        <span class="respuesta-comunitaria">Escúchanos, Señor.</span>
+      </p>
+      <p>Para que el Señor, si así le agrada, nos conceda la gracia que hoy le confiamos.
+        <span class="respuesta-comunitaria">Escúchanos, Señor.</span>
+      </p>
+    </section>
+
+    <section class="bloque-gozos">
+      <h2><span class="marca-estrella">✦</span> Gozos</h2>
+      <div class="coro-inicial">
+        ✦ Dulce Jesús mío, mi niño adorado,<br>ven a nuestras almas, ven no tardes tanto. ✦
+      </div>
+
+      <div class="estrofa-gozo">
+        <span class="verso">Oh sapiencia suma del Dios soberano,</span>
+        <span class="verso">que al nivel de un niño te has rebajado.</span>
+        <span class="verso">Oh divino niño, ven para enseñarnos</span>
+        <span class="verso">la prudencia que hace verdaderos sabios.</span>
+        <span class="coro-respuesta">Ven a nuestras almas, ven no tardes tanto.</span>
+      </div>
+
+      <div class="estrofa-gozo">
+        <span class="verso">Oh raíz sagrada de José que en lo alto</span>
+        <span class="verso">presentas al orbe tu fragante nardo.</span>
+        <span class="verso">Dulcísimo niño que has sido llamado</span>
+        <span class="verso">lirio de los valles, bella flor del campo.</span>
+        <span class="coro-respuesta">Ven a nuestras almas, ven no tardes tanto.</span>
+      </div>
+
+      <div class="estrofa-gozo">
+        <span class="verso">Oh luz de oriente, sol de eternos rayos,</span>
+        <span class="verso">que entre las tinieblas tu resplandor veamos.</span>
+        <span class="verso">Niño tan precioso, dicha del cristiano,</span>
+        <span class="verso">brille la sonrisa de tus dulces labios.</span>
+        <span class="coro-respuesta">Ven a nuestras almas, ven no tardes tanto.</span>
+      </div>
+
+      <div class="estrofa-gozo">
+        <span class="verso">Rey de las naciones, Emanuel preclaro,</span>
+        <span class="verso">de Israel anhelo, pastor de rebaño.</span>
+        <span class="verso">Niño que apacientas con suave cayado,</span>
+        <span class="verso">ya la oveja arisca, ya el cordero manso.</span>
+        <span class="coro-respuesta">Ven a nuestras almas, ven no tardes tanto.</span>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="marca-estrella">✦</span> A la Santísima Virgen</h2>
+      <p>Soberana María, que por vuestras grandes virtudes, y especialmente por vuestra humildad, Dios quiso escogerte para ser su madre; os suplico que vos misma preparéis y dispongáis mi alma y la de todos, para el nacimiento espiritual de vuestro adorado Hijo.</p>
+      <p>¡Oh dulcísima Madre! Comunicadme algo del profundo recogimiento y tierno amor con que le recibisteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad.</p>
+      <p class="indicacion-rezo">— Rezar: Avemaría.</p>
+    </section>
+
+    <section>
+      <h2><span class="marca-estrella">✦</span> A San José</h2>
+      <p>¡Oh Santísimo José!, esposo de la Virgen María y padre putativo de Jesús.</p>
+      <p>Gracias a Dios que te escogió y a ti por responder con tanta virtud. Dios te dotó con todos los dones proporcionados a tan excelente grandeza; os ruego por el amor que tuviste al Divino Niño, me ayudes a tener el mismo fervor para recibirle en la Eucaristía. Amén.</p>
+      <p class="indicacion-rezo">— Rezar: Padre Nuestro, Avemaría y Gloria.</p>
+    </section>
+
+    <section>
+      <h2><span class="marca-estrella">✦</span> Oración al Niño Jesús</h2>
+      <p>Acordaos, ¡oh dulcísimo Niño Jesús!, que dijiste a la Venerable Margarita del Santísimo Sacramento:</p>
+      <p><em>«Todo lo que quieras pedir, pídelo por los méritos de mi infancia y nada te será negado».</em></p>
+      <p>Llenos de confianza en Vos, ¡oh Jesús, que sois la misma verdad!, venimos reconociendo que somos pecadores. Ayúdanos a llevar una vida santa, para conseguir una eternidad bienaventurada.</p>
+      <p>Nos entregamos a Vos, ¡oh Niño omnipotente!, seguros de que no quedará frustrada nuestra esperanza y de que, en virtud de vuestra divina promesa, acogeréis nuestra súplica. Amén.</p>
+    </section>
+
+    <section>
+      <h2><span class="marca-cruz">✝</span> Oración final</h2>
+      <p>Oh Jesús, que no viniste a ser servido sino a servir, haz que, siguiendo Tu ejemplo, sirvamos con generosidad a nuestros hermanos. Tú que vives y reinas por los siglos de los siglos. Amén.</p>
+    </section>
+
+    <div class="separador">✦ ✦ ✦</div>
+
+    <section>
+      <h2><span class="marca-cruz">✝</span> Padre nuestro, Avemaría y Gloria</h2>
+      <p>Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación y líbranos del mal. Amén.</p>
+      <p>Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.</p>
+      <p>Gloria al Padre y al Hijo y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>
+    </section>
+
+    <nav class="navegacion-dias" aria-label="Navegación de la novena">
+      <div class="fila-anterior-siguiente">
+        <a href="dia5.html" class="btn-nav btn-secundario">← Anterior: Día 5</a>
+        <a href="dia7.html" class="btn-nav btn-secundario">Siguiente: Día 7 →</a>
+      </div>
+      <a href="index.html" class="btn-nav btn-inicio">Volver al inicio</a>
+    </nav>
+  </main>
+</body>
+</html>
