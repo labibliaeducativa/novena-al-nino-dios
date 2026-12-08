@@ -285,7 +285,46 @@
         Recurso gratuito creado para la evangelización y la oración familiar. Se autoriza y anima su difusión libre sin fines de lucro.
       </span>
     </footer>
-    
+
+    <!-- Reproductor navideño ambiental con botón flotante ON/OFF -->
+    <audio id="musica-navidad" loop preload="auto">
+      <source src="ElBurritodeBelén.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="btn-musica" onclick="alternarMusicaNavidad()"
+            style="position: fixed; bottom: 18px; right: 18px; z-index: 999; background-color: #2e7d32; color: #ffffff; border: 2px solid #d4af37; border-radius: 999px; padding: 10px 16px; font-size: 14px; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.25); cursor: pointer;">
+      🎵 Música: OFF
+    </button>
+
+    <script>
+      const audioNavidad = document.getElementById('musica-navidad');
+      const btnMusica = document.getElementById('btn-musica');
+      let musicaIniciada = false;
+
+      // Inicia suavemente al primer toque en la pantalla
+      document.addEventListener('click', function iniciarAlPrimerToque(e) {
+        if (!musicaIniciada && e.target.id !== 'btn-musica') {
+          audioNavidad.volume = 0.45; // Volumen suave para acompañar la lectura
+          audioNavidad.play().then(() => {
+            musicaIniciada = true;
+            btnMusica.textContent = '🎵 Música: ON';
+          }).catch(() => {});
+        }
+      }, { once: true });
+
+      // Botón manual para encender o apagar cuando quieran
+      function alternarMusicaNavidad() {
+        if (audioNavidad.paused) {
+          audioNavidad.volume = 0.45;
+          audioNavidad.play();
+          musicaIniciada = true;
+          btnMusica.textContent = '🎵 Música: ON';
+        } else {
+          audioNavidad.pause();
+          btnMusica.textContent = '🔇 Música: OFF';
+        }
+      }
+    </script>
 
 </body>
 </html>
