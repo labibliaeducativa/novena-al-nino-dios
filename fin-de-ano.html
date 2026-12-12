@@ -1,1 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celebración del 31/12 · Actividad Familiar de Fin de Año</title>
+  <style>
+    :root {
+      --noche: #0d1629;
+      --noche-2: #152340;
+      --pergamino: #fffcf6;
+      --crema: #f7f0e2;
+      --tinta: #231e18;
+      --suave: #5f5549;
+      --oro: #c59336;
+      --oro-claro: #f4d68c;
+      --terracota: #8f2d1e;
+      --verde-wa: #1b8748;
+      --borde: #e6d7bd;
+      --escala: 1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: calc(17px * var(--escala));
+      line-height: 1.68;
+      color: var(--tinta);
+      background:
+        radial-gradient(circle at 20% 0%, #1e3159 0%, transparent 45%),
+        radial-gradient(circle at 85% 8%, #2a2142 0%, transparent 40%),
+        linear-gradient(180deg, var(--noche) 0%, var(--noche-2) 310px, var(--crema) 310px, var(--crema) 100%);
+      padding: 0 14px 48px;
+    }
+    main { max-width: 700px; margin: 0 auto; }
+    .ico { width: 18px; height: 18px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; }
+    .ico svg { width: 100%; height: 100%; }
+    .nav-superior { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 14px 2px 4px; font-family: system-ui, -apple-system, sans-serif; }
+    .pill-nav { display: inline-flex; align-items: center; gap: 6px; font-size: 0.84rem; font-weight: 700; color: var(--oro-claro); background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(244, 214, 140, 0.35); padding: 7px 13px; border-radius: 999px; text-decoration: none; }
+    .hero { text-align: center; color: #fff; padding: 18px 10px 26px; }
+    .badge { display: inline-block; font-family: system-ui, -apple-system, sans-serif; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--oro-claro); border: 1px solid rgba(244, 214, 140, 0.45); background: rgba(255, 255, 255, 0.06); padding: 5px 14px; border-radius: 999px; }
+    .emblema-hero { width: 68px; height: 68px; margin: 14px auto 8px; border-radius: 50%; background: radial-gradient(circle, rgba(244, 214, 140, 0.25) 0%, rgba(255, 255, 255, 0.04) 72%); border: 1px solid rgba(244, 214, 140, 0.5); display: flex; align-items: center; justify-content: center; color: var(--oro-claro); }
+    .emblema-hero .ico { width: 34px; height: 34px; }
+    .hero h1 { margin: 6px 0 8px; font-size: 1.82rem; line-height: 1.18; color: #fff8eb; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.4); }
+    .hero p { margin: 0 auto; max-width: 500px; font-size: 0.98rem; color: #dbe4f7; }
+    .barra-util { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: rgba(255, 252, 246, 0.96); border: 1px solid var(--borde); border-radius: 14px; padding: 10px 14px; margin-bottom: 16px; box-shadow: 0 10px 28px rgba(13, 22, 41, 0.14); font-family: system-ui, -apple-system, sans-serif; }
+    .barra-util span { font-size: 0.82rem; font-weight: 600; color: var(--suave); }
+    .grupo-letra { display: flex; gap: 6px; }
+    .btn-letra { border: 1px solid var(--borde); background: var(--crema); color: var(--tinta); font-weight: 700; border-radius: 8px; padding: 5px 10px; cursor: pointer; font-size: 0.85rem; }
+    .tarjeta { background: var(--pergamino); border: 1px solid var(--borde); border-radius: 18px; padding: 20px 18px; margin-bottom: 16px; box-shadow: 0 6px 20px rgba(35, 30, 24, 0.05); position: relative; overflow: hidden; }
+    .tarjeta::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--terracota), var(--oro), var(--terracota)); }
+    .paso-num { font-family: system-ui, -apple-system, sans-serif; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--oro); margin-bottom: 4px; display: block; }
+    h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-size: 1.32rem; line-height: 1.25; color: var(--terracota); }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    .actitudes { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 14px 0; }
+    @media (min-width: 560px) { .actitudes { grid-template-columns: 1fr 1fr; } }
+    .actitud-item { background: var(--crema); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 13px; }
+    .actitud-item strong { display: block; color: var(--terracota); font-family: system-ui, -apple-system, sans-serif; font-size: 0.92rem; margin-bottom: 3px; }
+    .actitud-item span { font-size: 0.93rem; color: var(--tinta); line-height: 1.48; display: block; }
+    .salmo-lista { list-style: none; padding: 0; margin: 0; }
+    .salmo-lista li { padding: 8px 0 8px 12px; border-left: 3px solid var(--oro); margin-bottom: 8px; }
+    .salmo-lista b { color: var(--oro); font-family: system-ui, sans-serif; font-size: 0.85rem; margin-right: 4px; }
+    .evangelio-box { background: linear-gradient(135deg, #fbf4e4 0%, #f5e9cf 100%); border: 1px solid #dfc693; border-radius: 14px; padding: 16px; margin-top: 8px; }
+    .evangelio-texto { font-style: italic; font-size: 1.05em; color: #2c2115; }
+    .aclamacion { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #d3b479; font-size: 0.95rem; }
+    .cuento-tarjeta { background: linear-gradient(180deg, #131f38 0%, #1c2d52 100%); color: #f6efe2; border: 1px solid #354c7c; }
+    .cuento-tarjeta::before { background: linear-gradient(90deg, var(--oro), var(--oro-claro), var(--oro)); }
+    .cuento-tarjeta h2 { color: var(--oro-claro); }
+    .cuento-tarjeta p { color: #eef2fb; }
+    .moraleja { margin-top: 16px; background: rgba(244, 214, 140, 0.12); border: 1px solid rgba(244, 214, 140, 0.45); border-radius: 12px; padding: 14px; color: #fff6df; }
+    .moraleja strong { color: var(--oro-claro); font-family: system-ui, sans-serif; text-transform: uppercase; font-size: 0.82rem; letter-spacing: 0.08em; display: block; margin-bottom: 4px; }
+    .rubrica { display: flex; align-items: flex-start; gap: 10px; background: #f5ecdc; border-radius: 10px; padding: 11px 12px; font-size: 0.92rem; color: var(--suave); margin-bottom: 12px; }
+    .peticiones { list-style: none; padding: 0; margin: 12px 0; }
+    .peticion-item { display: flex; align-items: flex-start; gap: 11px; padding: 11px 12px; margin-bottom: 8px; background: #fff; border: 1px solid var(--borde); border-radius: 12px; cursor: pointer; transition: background 0.2s, border-color 0.2s; }
+    .peticion-item.encendida { background: #fff8e7; border-color: var(--oro); }
+    .vela-marca { width: 22px; height: 22px; flex-shrink: 0; margin-top: 2px; color: #b7aba0; transition: color 0.25s, transform 0.25s; }
+    .peticion-item.encendida .vela-marca { color: #d98218; transform: scale(1.12); }
+    .peticion-texto { flex: 1; }
+    .resp-todos { display: block; margin-top: 3px; font-size: 0.88rem; font-weight: 700; color: var(--terracota); }
+    .linea-padre-nuestro { display: flex; align-items: center; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--borde); }
+    .oracion-cierre { background: var(--crema); border-left: 4px solid var(--terracota); padding: 14px 16px; border-radius: 0 12px 12px 0; margin-bottom: 14px; }
+    .brindis-box { background: linear-gradient(135deg, #8f2d1e 0%, #6d1f13 100%); color: #fff; border-radius: 16px; padding: 18px; text-align: center; margin-top: 12px; }
+    .brindis-box .etiqueta-brindis { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: system-ui, sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--oro-claro); font-weight: 700; margin-bottom: 6px; }
+    .brindis-box p { font-size: 1.08rem; margin-bottom: 14px; }
+    .abrazo-box { background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(244, 214, 140, 0.5); border-radius: 12px; padding: 14px; }
+    .abrazo-box strong { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: system-ui, sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--oro-claro); margin-bottom: 4px; }
+    .abrazo-frase { display: block; font-size: 1.12rem; font-weight: 700; color: #fff; }
+    .panel-conexiones { background: var(--pergamino); border: 1px solid var(--borde); border-radius: 18px; padding: 18px; margin-top: 20px; text-align: center; }
+    .panel-conexiones h3 { margin: 0 0 12px; font-family: system-ui, -apple-system, sans-serif; font-size: 0.92rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--suave); }
+    .grid-botones { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 520px) { .grid-botones { grid-template-columns: 1fr 1fr; } }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: system-ui, -apple-system, sans-serif; font-size: 0.95rem; font-weight: 700; padding: 13px 16px; border-radius: 12px; border: 1px solid var(--terracota); background: var(--terracota); color: #fff; text-decoration: none; cursor: pointer; }
+    .btn-wa { background: var(--verde-wa); border-color: var(--verde-wa); color: #fff; }
+    .btn-sec { background: #fff; color: var(--terracota); }
+    .btn-rosario { background: var(--noche-2); border-color: var(--noche-2); color: var(--oro-claro); }
+    footer { text-align: center; margin-top: 22px; font-family: system-ui, sans-serif; font-size: 0.86rem; color: var(--suave); }
+  </style>
+</head>
+  
+<body>
+  <main>
+    <nav class="nav-superior">
+      <a class="pill-nav" href="navidad.html"><span class="ico" data-ico="flecha"></span><span>Regresar a Navidad</span></a>
+      <a class="pill-nav" href="index.html"><span class="ico" data-ico="casa"></span><span>Inicio Novena</span></a>
+    </nav>
 
+    <header class="hero">
+      <span class="badge">31 de diciembre · Actividad Familiar</span>
+      <div class="emblema-hero"><span class="ico" data-ico="estrella"></span></div>
+      <h1>Celebración de Fin de Año en Familia</h1>
+      <p>Un encuentro junto al pesebre para agradecer, perdonar y recibir juntos el nuevo año de la mano de Dios.</p>
+    </header>
+
+    <div class="barra-util">
+      <span>Tamaño de lectura</span>
+      <div class="grupo-letra">
+        <button class="btn-letra" type="button" onclick="cambiarLetra(-0.08)">A-</button>
+        <button class="btn-letra" type="button" onclick="cambiarLetra(0)">Normal</button>
+        <button class="btn-letra" type="button" onclick="cambiarLetra(0.1)">A+</button>
+      </div>
+    </div>
+
+    <section class="tarjeta">
+      <span class="paso-num">Momento 1 · Bienvenida</span>
+      <h2>Palabras de bienvenida e introducción</h2>
+      <p><strong>Queridos familiares:</strong></p>
+      <p>Sean todos bienvenidos a esta noche especial. Hoy cerramos un año y abrimos otro, y queremos hacerlo juntos, como familia.</p>
+      <p>Cada uno de nosotros trae su propia historia de este año: alegrías, esfuerzos, cansancios y también momentos difíciles.</p>
+      <p>Esta noche no venimos a juzgar, sino a escucharnos con respeto y cariño.</p>
+      <p>Les invitamos a vivir este compartir con <strong>cuatro actitudes</strong>:</p>
+      <div class="actitudes">
+        <div class="actitud-item"><strong>1. Fraternidad</strong><span>Somos una familia, y nuestra fuerza está en estar unidos. Nadie sobra y todos importan.</span></div>
+        <div class="actitud-item"><strong>2. Perdón</strong><span>Si hubo palabras o gestos que hirieron, es momento de soltarlos. Pedir perdón y perdonar nos hace más libres.</span></div>
+        <div class="actitud-item"><strong>3. Aceptación</strong><span>Aceptemos a cada uno como es, con sus virtudes y sus límites, y aceptemos también lo vivido, porque de todo se aprende.</span></div>
+        <div class="actitud-item"><strong>4. Progreso</strong><span>Miremos cuánto hemos crecido y hacia dónde queremos avanzar, con pasos pequeños y concretos.</span></div>
+      </div>
+      <p>Que este rato nos ayude a agradecer lo recibido, reconciliarnos y comenzar el nuevo año con esperanza. Pongamos nuestra familia en manos de Dios, para que nos bendiga y nos guarde.</p>
+      <p><strong>¡Bienvenidos, y que comience el compartir!</strong></p>
+    </section>
+
+    <section class="tarjeta">
+      <span class="paso-num">Momento 2 · Acción de gracias</span>
+      <h2><span class="ico" data-ico="cruz"></span><span>Salmo 118 (1-6)</span></h2>
+      <ul class="salmo-lista">
+        <li><b>1.</b> Den gracias al Señor, pues él es bueno, pues su bondad perdura para siempre.</li>
+        <li><b>2.</b> Que lo diga Israel: ¡su bondad es para siempre!</li>
+        <li><b>3.</b> Que lo diga la casa de Aarón: ¡su bondad es para siempre!</li>
+        <li><b>4.</b> Que lo digan los que temen al Señor: ¡su bondad es para siempre!</li>
+        <li><b>5.</b> Al Señor, en mi angustia, le clamé, y me respondió sacándome de apuros.</li>
+        <li><b>6.</b> Si el Señor está conmigo, no temo, ¿qué podrá hacerme el hombre?</li>
+      </ul>
+    </section>
+
+    <section class="tarjeta">
+      <span class="paso-num">Momento 3 · Palabra de Dios</span>
+      <h2><span class="ico" data-ico="estrella"></span><span>Del Evangelio según San Mateo (Mt 28, 20)</span></h2>
+      <div class="evangelio-box">
+        <p class="evangelio-texto">«...Vayan pues y hagan que todos los pueblos sean mis discípulos y enséñenles a cumplir todo lo que yo les he encomendado a ustedes. Yo estoy con ustedes todos los días hasta el fin del mundo...»</p>
+        <div class="aclamacion"><strong>Palabra del Señor.</strong><br><strong>R/</strong> Gloria a ti, Señor Jesús.</div>
+      </div>
+    </section>
+
+    <section class="tarjeta cuento-tarjeta">
+      <span class="paso-num">Momento 4 · Reflexión familiar</span>
+      <h2><span class="ico" data-ico="destello"></span><span>El taller de las semillas de luz</span></h2>
+      <p>Cuentan que en lo alto de una montaña, justo donde terminan las nubes y empieza el cielo, existe un gran taller. Allí, cada 31 de diciembre, los ángeles preparan las mochilas que cada persona en la Tierra llevará durante el año nuevo.</p>
+      <p>Un año, un ángel aprendiz llamado Gabriel miraba con asombro las estanterías llenas de paquetes brillantes. Se acercó a su maestro y le preguntó:</p>
+      <p>—Maestro, ¿qué vamos a poner este año en la mochila de las familias? ¿Les ponemos un mapa para que no se pierdan, un escudo para que nada les duela o un cofre lleno de monedas para que nunca les falte nada?</p>
+      <p>El maestro soltó una carcajada tan alegre que hizo tintinear las estrellas.</p>
+      <p>—¡Si les damos todo resuelto, se aburrirían mucho en el camino! —respondió el maestro—. Mira, para los <strong>niños</strong>, pondremos un frasco de asombro y risas contagiosas, para que le recuerden a los mayores que la vida es un regalo para disfrutar hoy.</p>
+      <p>Gabriel asintió sonriendo y señaló a los siguientes en la lista:</p>
+      <p>—¿Y para los <strong>adolescentes y jóvenes</strong>? A veces sienten que el mundo va muy rápido o tienen muchas preguntas sobre su futuro.</p>
+      <p>—A ellos les pondremos una brújula de valentía y sueños grandes —dijo el maestro—. Para que sepan que Dios confía en sus talentos, que no tengan miedo de equivocarse y que su alegría tiene el poder de renovar el mundo.</p>
+      <p>—¿Y qué hay de los <strong>adultos</strong>? —preguntó Gabriel—. Ellos cargan con las responsabilidades, el trabajo y a veces se cansan.</p>
+      <p>—Para los adultos pondremos un motor de paciencia, fe y abrazos que curan —respondió el maestro con ternura—. Para que cuando el camino se ponga cuesta arriba, recuerden que no caminan solos, porque Dios va sosteniendo cada uno de sus pasos.</p>
+      <p>Finalmente, el maestro tomó un puñado de algo que parecía polvo dorado y lo repartió por igual en todas las mochilas, sin importar la edad.</p>
+      <p>—¿Qué es eso? —preguntó Gabriel.</p>
+      <p>—Son <strong>semillas de gratitud</strong> —explicó el maestro—. Es el secreto más grande del cielo: quien aprende a dar gracias por lo que tiene, por la familia que lo rodea y por el simple milagro de estar vivo, descubre que la verdadera bendición no es tener una vida perfecta, sino caminar de la mano de Dios en cada momento.</p>
+      <p>Justo antes de que sonaran las doce campanadas en la Tierra, los ángeles soltaron las mochilas hacia cada hogar, dejando una estela de luz y alegría listos para estrenar un nuevo comienzo.</p>
+      <div class="moraleja"><strong>Moraleja</strong>Cada miembro de la familia tiene un don especial que aportar en el nuevo año: la alegría de los niños, la fuerza y los sueños de los jóvenes, y la fe y el sostén de los adultos. Cuando caminamos juntos, agradecidos y confiando en Dios, cualquier año nuevo se convierte en una gran bendición.</div>
+    </section>
+        <section class="tarjeta">
+      <span class="paso-num">Momento 5 · Peticiones</span>
+      <h2>Oración de petición</h2>
+      <p><strong>Guía:</strong> Hermanos, Dios conoce lo que necesitamos, pero se alegra de que se lo digamos con confianza, como hijos a un padre. Él prometió estar con nosotros todos los días. Por eso presentemos ahora, con sencillez y fe, lo que llevamos en el corazón para el año que comienza.</p>
+      <div class="rubrica"><span class="ico" data-ico="vela"></span><div><em>Cada uno presenta su petición (enciende su velita o toca cada petición aquí abajo); todos responden después de cada una:</em> <strong>«Te lo pedimos, Señor.»</strong></div></div>
+      <ul class="peticiones" id="lista-peticiones"></ul>
+      <p><strong>Guía:</strong> Padre bueno, acoge estas peticiones que tus hijos te presentan esta noche. Las pronunciadas en voz alta y las guardadas en el silencio del corazón. Concédenos lo que más nos conviene, y danos la fe para confiar en ti cada uno de los 365 días del año nuevo. Por Jesucristo nuestro Señor.</p>
+      <p><strong>Todos:</strong> Amén.</p>
+      <div class="linea-padre-nuestro"><span class="ico" data-ico="estrella"></span><span><em>Digamos todos la oración que Jesús enseñó:</em> <strong>Padre Nuestro...</strong></span></div>
+    </section>
+
+    <section class="tarjeta">
+      <span class="paso-num">Momento 6 · Cierre y Año Nuevo</span>
+      <h2>Oración de cierre de año en familia</h2>
+      <div class="oracion-cierre">
+        <p>Señor, gracias por este año que hoy termina.<br>Gracias por las risas compartidas, por los aprendizajes y por habernos sostenido en cada paso.</p>
+        <p>Al abrir las puertas a este nuevo año, te entregamos nuestra familia:<br>guarda la alegría en el corazón de los niños,<br>ilumina los sueños y decisiones de nuestros jóvenes,<br>y renueva las fuerzas y la fe de los adultos.</p>
+        <p>Que nunca nos falte salud, unión, paz en nuestro hogar y un corazón agradecido para reconocerte en cada día.</p>
+        <p><strong>¡En tus manos ponemos este nuevo comienzo! Amén.</strong></p>
+      </div>
+      <div class="brindis-box">
+        <span class="etiqueta-brindis"><span class="ico" data-ico="copa"></span><span>Brindis por la unión familiar</span></span>
+        <p>«¡Que en este nuevo año nos sobren motivos para reír, fuerzas para soñar y abrazos para compartir! ¡Por nuestra familia, salud!»</p>
+        <div class="abrazo-box">
+          <strong><span class="ico" data-ico="destello"></span><span>Antes del abrazo (todos en voz alta)</span></strong>
+          <span class="abrazo-frase">«¡Por la vida, por la fe y por cada día nuevo que Dios nos regala juntos! ¡Feliz Año Nuevo!»</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-conexiones">
+      <h3>Difundir y continuar rezando</h3>
+      <div class="grid-botones">
+        <a class="btn btn-wa" id="btn-whatsapp" href="#" target="_blank" rel="noopener">
+          <span class="ico" data-ico="whatsapp"></span><span>Difundir por WhatsApp</span>
+        </a>
+        <button class="btn" id="btn-compartir" type="button">
+          <span class="ico" data-ico="compartir"></span><span>Compartir guía</span>
+        </button>
+        <a class="btn btn-sec" href="navidad.html">
+          <span class="ico" data-ico="flecha"></span><span>Regresar a Navidad</span>
+        </a>
+        <a class="btn btn-sec" href="index.html">
+          <span class="ico" data-ico="casa"></span><span>Portada Novena</span>
+        </a>
+        <a class="btn btn-rosario" id="link-rosario" href="#" style="grid-column: 1 / -1;">
+          <span class="ico" data-ico="rosario"></span><span>Ir al Santo Rosario (Contemplar con María)</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>© 2026 La Biblia Educativa</footer>
+  </main>
+
+  <script>
+    const NS = "http://www.w3." + "org/2000/svg";
+    function crearSvg(formas, relleno) {
+      const s = document.createElementNS(NS, "svg");
+      s.setAttribute("viewBox", "0 0 24 24");
+      s.setAttribute("fill", relleno ? "currentColor" : "none");
+      if (!relleno) {
+        s.setAttribute("stroke", "currentColor");
+        s.setAttribute("stroke-width", "2");
+        s.setAttribute("stroke-linecap", "round");
+        s.setAttribute("stroke-linejoin", "round");
+      }
+      formas.forEach((d) => {
+        const p = document.createElementNS(NS, "path");
+        p.setAttribute("d", d);
+        s.appendChild(p);
+      });
+      return s;
+    }
+
+    const trazos = {
+      flecha: [["M19 12H5", "M12 19l-7-7 7-7"], false],
+      casa: [["M3 10.5L12 3l9 7.5", "M5 9.5V20h14V9.5"], false],
+      estrella: [["M12 3l2.2 6.8H21l-5.5 4 2.1 6.7L12 16.4l-5.6 4.1 2.1-6.7L3 9.8h6.8z"], false],
+      destello: [["M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6z"], false],
+      cruz: [["M12 2v20", "M7 7h10"], false],
+      vela: [["M12 2c2.2 2.7 3.3 4.5 3.3 6.3a3.3 3.3 0 1 1-6.6 0C8.7 6.5 9.8 4.7 12 2zm-3 11h6a1 1 0 0 1 1 1v7H8v-7a1 1 0 0 1 1-1z"], true],
+      copa: [["M8 2h8l-1 8a3 3 0 0 1-6 0L8 2z", "M12 13v8", "M8 21h8"], false],
+      whatsapp: [["M12.04 2a9.9 9.9 0 0 0-8.44 15.1L2 22l5.05-1.56A9.9 9.9 0 1 0 12.04 2zm5.77 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.59.82 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.14.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38z"], true],
+      compartir: [["M18 5a3 3 0 1 0 0 .01", "M6 12a3 3 0 1 0 0 .01", "M18 19a3 3 0 1 0 0 .01", "M8.6 13.5l6.8 4", "M15.4 6.5l-6.8 4"], false],
+      rosario: [["M12 3a6 6 0 1 0 0 12 6 6 0 0 0 0-12z", "M12 15v6", "M9.5 18h5"], false]
+    };
+
+    document.querySelectorAll("[data-ico]").forEach((el) => {
+      const cfg = trazos[el.getAttribute("data-ico")];
+      if (cfg) el.appendChild(crearSvg(cfg[0], cfg[1]));
+    });
+
+    const listaTextoPeticiones = [
+      "Por la unión, el respeto y el perdón dentro de nuestro hogar.",
+      "Por los abuelos y los mayores, para que tengan salud y compañía.",
+      "Por los niños y jóvenes, para que crezcan en valores y encuentren buenos amigos.",
+      "Por los padres, para que tengan paciencia, sabiduría y alegría al educar.",
+      "Por la salud de cada miembro de la familia y por los enfermos que conocemos.",
+      "Por el trabajo, el estudio y el sustento, para que nunca falte el pan en la mesa.",
+      "Por nuestros vecinos y la comunidad, para que reine la solidaridad.",
+      "Por Venezuela, para que haya paz, unidad y esperanza.",
+      "Por quienes están lejos de la familia, incluidos los emigrantes, para que se sientan cerca y protegidos.",
+      "Por quienes ya no están con nosotros, para que descansen en paz."
+    ];
+
+    const ulPeticiones = document.getElementById("lista-peticiones");
+    listaTextoPeticiones.forEach((texto) => {
+      const li = document.createElement("li");
+      li.className = "peticion-item";
+      const marca = document.createElement("span");
+      marca.className = "vela-marca ico";
+      marca.appendChild(crearSvg(trazos.vela[0], true));
+      const caja = document.createElement("div");
+      caja.className = "peticion-texto";
+      caja.textContent = texto;
+      const resp = document.createElement("span");
+      resp.className = "resp-todos";
+      resp.textContent = "Todos: Te lo pedimos, Señor.";
+      caja.appendChild(resp);
+      li.appendChild(marca);
+      li.appendChild(caja);
+      li.addEventListener("click", () => li.classList.toggle("encendida"));
+      ulPeticiones.appendChild(li);
+    });
+
+    const dominio = "https://labibliaeducativa." + "github.io/";
+    const rutaRosario = dominio + "contemplar-con-maria/";
+    const rutaActual = dominio + "novena-al-nino-dios/" + "fin-de-ano.html";
+    const mensajeDifusion = "Te comparto esta hermosa Actividad Familiar para el 31/12 (Fin de Año): oración, Salmo 118, cuento El taller de las semillas de luz, peticiones y brindis en familia: ";
+
+    document.getElementById("link-rosario").href = rutaRosario;
+    document.getElementById("btn-whatsapp").href = "https://api.whatsapp." + "com/send?text=" + encodeURIComponent(mensajeDifusion + rutaActual);
+
+    document.getElementById("btn-compartir").addEventListener("click", async () => {
+      const datos = { title: "Actividad Familiar 31/12 · Fin de Año", text: mensajeDifusion, url: rutaActual };
+      if (navigator.share) {
+        try { await navigator.share(datos); } catch (_) {}
+      } else {
+        window.open(document.getElementById("btn-whatsapp").href, "_blank");
+      }
+    });
+
+    let escalaActual = 1;
+    function cambiarLetra(delta) {
+      escalaActual = delta === 0 ? 1 : Math.min(1.28, Math.max(0.9, escalaActual + delta));
+          document.getElementById("link-rosario").href = rutaRosario;
+    document.getElementById("btn-whatsapp").href = "https://api.whatsapp." + "com/send?text=" + encodeURIComponent(mensajeDifusion + rutaActual);
+
+    document.getElementById("btn-compartir").addEventListener("click", async () => {
+      const datos = { title: "Actividad Familiar 31/12 · Fin de Año", text: mensajeDifusion, url: rutaActual };
+      if (navigator.share) {
+        try { await navigator.share(datos); } catch (_) {}
+      } else {
+        window.open(document.getElementById("btn-whatsapp").href, "_blank");
+      }
+    });
+
+    let escalaActual = 1;
+    function cambiarLetra(delta) {
+      escalaActual = delta === 0 ? 1 : Math.min(1.28, Math.max(0.9, escalaActual + delta));
+      document.documentElement.style.setProperty("--escala", escalaActual);
+    }
+  </script>
+</body>
+</html>
