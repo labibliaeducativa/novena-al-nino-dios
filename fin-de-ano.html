@@ -325,23 +325,9 @@
     let escalaActual = 1;
     function cambiarLetra(delta) {
       escalaActual = delta === 0 ? 1 : Math.min(1.28, Math.max(0.9, escalaActual + delta));
-          document.getElementById("link-rosario").href = rutaRosario;
-    document.getElementById("btn-whatsapp").href = "https://api.whatsapp." + "com/send?text=" + encodeURIComponent(mensajeDifusion + rutaActual);
-
-    document.getElementById("btn-compartir").addEventListener("click", async () => {
-      const datos = { title: "Actividad Familiar 31/12 · Fin de Año", text: mensajeDifusion, url: rutaActual };
-      if (navigator.share) {
-        try { await navigator.share(datos); } catch (_) {}
-      } else {
-        window.open(document.getElementById("btn-whatsapp").href, "_blank");
-      }
-    });
-
-    let escalaActual = 1;
-    function cambiarLetra(delta) {
-      escalaActual = delta === 0 ? 1 : Math.min(1.28, Math.max(0.9, escalaActual + delta));
       document.documentElement.style.setProperty("--escala", escalaActual);
     }
   </script>
 </body>
 </html>
+
